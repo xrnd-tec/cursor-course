@@ -11,6 +11,8 @@ A small shopping cart. **Open `index.html` and you can see on screen exactly wha
 
 The page uses ES modules, so if you double-click the file and open it in your operating system's browser, **loading is blocked and the numbers stay as “…”** (a `file://` restriction).
 
+**Without Cursor** (for example with the OpenCode app), run `node practice/serve.mjs` from the repo root and open `http://localhost:8080` in any browser. Keep that terminal open; stop it with `Ctrl+C`.
+
 ## Files
 
 | File | What is in it | Good practice for |
@@ -20,6 +22,7 @@ The page uses ES modules, so if you double-click the file and open it in your op
 | `cart.js` | The cart. `getSubtotal` has a **bug that produces NaN** | `@` references, fixing a bug |
 | `greeter.js` | The greeting shown in the page heading | Tab, `Ctrl+K` |
 | `index.js` | Entry point for the terminal exercise | The combined exercise |
+| `serve.mjs` | A tiny local server for `index.html` (`node practice/serve.mjs`) | Leave it alone |
 
 ## What you can see on screen
 
@@ -33,6 +36,6 @@ Once you have fixed something and saved it, **reload the browser**. The display 
 
 ## Notes
 
-**You do not need Node.js to run the page (`index.html`).** The browser is enough.
+**In Cursor, you do not need Node.js to run the page (`index.html`).** The built-in browser is enough. Without Cursor, Node.js runs `serve.mjs`.
 
 Node.js is only needed for the terminal exercise that runs `index.js` (`node practice/index.js`). That file is ESM, which is why the `package.json` at the repo root has `"type": "module"`.
