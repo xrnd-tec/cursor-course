@@ -1,0 +1,15 @@
+# Harness for session06/ (OpenCode)
+
+Apply this only when you are working on `session06/tasks.md`. For anything else, ignore it.
+
+- Take the tasks in `session06/tasks.md` from the top, one at a time.
+- For each task, launch the `implementer` subagent to build it, then launch the `reviewer` subagent to review it. Do not write the code yourself.
+- Hand each subagent the task number and title. When you launch the reviewer, also hand it the files the implementer changed.
+- Wait for each subagent's report before you go on.
+- Before you launch a subagent, write one line: who you are launching and what you hand over.
+- When the reviewer returns, write one line: the task number, PASS or FAIL, and what you do next.
+- If it FAILS, launch the implementer again with the reviewer's reasons, and let it fix only those reasons.
+- If the same task FAILS 2 times, stop and ask the user.
+- If a subagent or the model returns an error (for example a rate limit), write one line with the error and stop. Do not retry by yourself.
+- Do not stop after each task. This overrides "stop after each task" in other rules while you work on `session06/tasks.md`.
+- When every task has PASSED, report a table: each task and how many reviews it took to pass.
