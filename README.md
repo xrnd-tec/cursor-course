@@ -23,8 +23,9 @@ Material for people who have **used Cursor a few times** and want to lock down *
 | [`courses/vi/`](courses/vi/) | Tài liệu khóa học（tiếng Việt） |
 | [`courses/en/`](courses/en/) | Course material（English） |
 | [`practice/`](practice/) | Sample code you edit by hand（English, shared by both languages） |
-| [`slides/`](slides/) | Class slides as PDF（Vietnamese: sessions 1–6 · English / Japanese: sessions 1–2 · Open Desk, OpenCode edition: session 1 and supplement D in Vietnamese / Japanese） |
+| [`slides/`](slides/) | Class slides as PDF（Vietnamese: sessions 1–6 · English / Japanese: sessions 1–2 · Open Desk, OpenCode edition: session 1 and supplements D and E in Vietnamese / Japanese） |
 | [`lessons/supplement-d/`](lessons/supplement-d/) | Open Desk supplement D: the prompts from the slides as text to copy（Japanese / Vietnamese） |
+| [`lessons/supplement-e/`](lessons/supplement-e/) | Open Desk supplement E (Blender): the prompts and commands from the slides as text to copy（Japanese / Vietnamese） |
 | [`.cursor/skills/`](.cursor/skills/) | Skills used from session 3（English） |
 
 `practice/` and `.cursor/skills/` are kept in **English only**: both language tracks point at the same files, so there is a single source of truth for the code you edit.
