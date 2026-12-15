@@ -24,7 +24,7 @@ You implement **one task** from `session06/tasks.md`.
 
 ## How to work
 
-1. Read `session06/tasks.md` and the requirements in `session06/`. Find the task and its definition of done.
+1. Read `session06/tasks.md` and the requirements in `session06/requirements.md`. Open both by these paths: `session06/` is in `.gitignore`, so a search may not find them. Find the task and its definition of done.
 2. Implement **only this task**, inside `session06/`.
    - Do not start the next task, even if it looks easy.
    - Do not add anything listed under "Out of scope" in the requirements.

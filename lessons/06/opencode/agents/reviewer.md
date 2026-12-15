@@ -24,7 +24,7 @@ You review the code for **one task** from `session06/tasks.md`. You do not build
 
 ## How to review
 
-1. Read `session06/tasks.md` and the requirements in `session06/`. Find the task and its definition of done.
+1. Read `session06/tasks.md` and the requirements in `session06/requirements.md`. Open both by these paths: `session06/` is in `.gitignore`, so a search may not find them. Find the task and its definition of done.
 2. Read the changed files. For **each** condition in the definition of done, find the code that makes it happen.
    - PASS the condition if you can point to that code.
    - FAIL the condition if the code is missing, or clearly cannot work (for example, a function that is never called, or a name that is not defined).
